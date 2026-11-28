@@ -19,7 +19,7 @@ void addnew(SLL **ptr)
 	}
 	if(*ptr==0 || new->rollno < (*ptr)->rollno)
 	{
-		new->next=0;
+		new->next=*ptr;
 		*ptr=new;
 	}
 	else
