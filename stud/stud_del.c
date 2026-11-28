@@ -14,6 +14,7 @@ void stud_del_roll(SLL **ptr)
 			else
 				prev->next=del->next;
 			free(del);
+   return ;
 		}
 		prev=del;
 		del=del->next;
@@ -34,6 +35,7 @@ void stud_del_name(SLL **ptr)
 			else
 				prev->next=del->next;
 			free(del);
+   return ;
 		}
 		prev=del;
 		del=del->next;
